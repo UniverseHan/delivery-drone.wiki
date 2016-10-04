@@ -19,6 +19,8 @@
 * Motor Control
 * 드론의 조립
 * Flight Controller 선정
+* ESC(Electric Speed Controller)의 선정
+* 프로토타입용 모터의 선정
 
 ## Hardware Connection Digram
 
