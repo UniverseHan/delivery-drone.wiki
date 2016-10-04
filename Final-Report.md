@@ -102,7 +102,7 @@
 [[https://raw.githubusercontent.com/UniverseHan/delivery-drone/master/IMG_0690.JPG]]
 
 ### 내부 센서들 블록 선도
-[[https://github.com/UniverseHan/delivery-drone/blob/master/Sensor_Inner_Schematic.jpg]]
+[[https://raw.githubusercontent.com/UniverseHan/delivery-drone/master/Sensor_Inner_Schematic.jpg]]
 
 ## Software
 Ardupilot
