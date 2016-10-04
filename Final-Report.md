@@ -144,5 +144,8 @@ planing algorithm이라는 서적을 통해 기본적인 개념을 학습할 예
 ## GCS과의 통신이 끊어진 상황에서의 미션 수행
 통신 상태가 좋지 않거나 통신 거리가 너무나 먼경우 GCS(Ground Control Station)과 Drone과의 통신이 단절 되는경우가 존재한다. 이를 해결하기 위해서는 드론 스스로의 상황을 판단하고 미션을 수행하여야 하는데 여기서 중요한 점은 상황 인식과 스스로가 얼마나 이동을 하였는지를 판단하여 미션을 수행하는 능력이다. 어느정로 리서치를 하던중 의미있는 논문을 발견하게 되었다.
 
+[[https://github.com/UniverseHan/delivery-drone/blob/master/IMG_0698.JPG]]
+[[https://github.com/UniverseHan/delivery-drone/blob/master/IMG_0699.JPG]]
+[[https://github.com/UniverseHan/delivery-drone/blob/master/IMG_0700.JPG]]
 
 
