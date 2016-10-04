@@ -59,11 +59,8 @@
 * Motor Control
 * ESC(Electric Speed Controller)의 Interfacing
 
-## Hardware Connection Digram
 
-## Software Diagram
 
-## Details
 ### 프로토타이핑
 긴급 운송용 드론의 프로토타입의 목적은 다음과 같다.  
 - 드론제작에 필요한 Flight Controller 주요 센서 및 부품들의 사용법을 익힌다.
@@ -79,6 +76,15 @@
 * 안전해야한다
 
 #### Flight Controller
+
+### Prototype Connection Digram
+
+### Software
+* Flight Control Software
+* Ground Station
+* Firmwares
+
+### Interfacing
 
 ### FlightController와 ESC간의 통신
 ### 경로 계획
