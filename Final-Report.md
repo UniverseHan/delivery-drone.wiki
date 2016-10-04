@@ -2,5 +2,22 @@
 ## 조원
 석한울, 권성준, 최민창
 
-## 목적
-## 규격
+## 해결할 문제들
+* 모터의 구동
+* 비행
+* 1 Kg 물체 들기
+* 이동
+* 경로 계획
+* 
+
+## 해결한 문제들
+* 전원 구성
+* Motor Control
+
+## Hardware Connection Digram
+
+## Software Diagram
+
+## Details
+### FlightController와 ESC간의 통신
+### 
