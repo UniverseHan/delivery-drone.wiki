@@ -8,6 +8,18 @@
 ## 조원
 석한울, 권성준, 최민창
 
+## 금주 활동
+- 목적과 방향성 재점검
+- 프로토타입 드론의 Hardware Connection Digram 도출
+- 프로토타입 드론의 조립
+- 자세제어 알고리즘 조사
+- ESC Firmware Upload
+
+## 차주 계획
+- 프로토타입 드론의 완성
+- 프로토타입 드론의 비행
+- 프로토타입 기체의 가벼운 물체 적제 테스트
+
 ## 목표
 1. 프로토타입 드론의 수동 비행
 2. 프로토타입 드론의 자동 경로 이동
@@ -27,7 +39,8 @@
 16. 추락 대비
 
 
-## 해결할 문제들
+## 프로토타입 드론의 수동 비행
+### 
 * 모터의 구동
 * 비행
 * 1 Kg 물체 들기
@@ -39,19 +52,21 @@
 * GPS의 위치 오류시에도 위치를 올바르게 찾아 가기
 * 1차 프로토타입 버젼의 드론 조립 및 비행
 
-## 해결한 문제들
-* 전원 구성
+### 해결한 문제들
+* 프로토타입 드론의 스펙 선정
+* 프로토타입 드론의 물품 구입
+* 프로토타입 드론의 조립
 * Motor Control
-* 드론의 조립
-* Flight Controller 선정
-* ESC(Electric Speed Controller)의 선정
-* 프로토타입용 모터의 선정
+* ESC(Electric Speed Controller)의 Interfacing
 
 ## Hardware Connection Digram
 
 ## Software Diagram
 
 ## Details
+### 프로토타입 드론의 스펙 선정
+프로토타입용 드론은 
+
 ### FlightController와 ESC간의 통신
 ### 경로 계획
 #### Algorthms
