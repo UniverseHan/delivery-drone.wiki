@@ -132,7 +132,7 @@ Ardupilot
 [[https://github.com/UniverseHan/delivery-drone/blob/master/IMG_0695.JPG]]
 
 ### 자세 제어
-자세 추정이 완료되면 원하는 자세로의 제어는 일반적인 PID알고리즘과 SAS를 더하여 사용하기로 하였다.
+자세 추정이 완료되면 원하는 자세로의 제어는 일반적인 PID알고리즘과 SAS를 더하여 사용하기로 하였다. 일반적인 PID 피드백 루프를 사용하게 되면 발생하게 되는 문제가 몇가지 있는데 이런 문제를 참조한 논문을 통해서 적용하기로 하였다.
 
 ### Interfacing
 
