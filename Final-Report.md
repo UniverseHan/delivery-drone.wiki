@@ -1,4 +1,4 @@
-# 긴급한 상황에서의 운송 시스템
+# **Emergency Drone Delivery System**
 
 ## Project 목적
 1Kg 미만의 물체를 반경 5Km 이내의 거리에 위치한 지점에 안전하게 배달을 한다.
@@ -58,9 +58,7 @@
 * Motor Control
 * ESC(Electric Speed Controller)의 Interfacing
 
-
-
-### 프로토타이핑
+## 프로토타이핑
 긴급 운송용 드론의 프로토타입의 목적은 다음과 같다.  
 - 드론제작에 필요한 Flight Controller 주요 센서 및 부품들의 사용법을 익힌다.
 - Flight Controller와 컴포넌트들 간의 인터페이싱을 학습한다.
@@ -68,27 +66,40 @@
 - 물건을 적재함에 있어 발생되는 문제들을 도출한다.
 - 실재 물건을 적재하여서 목적을 달성하기위한 목표 스팩을 얻어 낸다.
 
-### 프로토타입 규격 선정
-#### 고려사항
+### 고려사항
 * 가격이 저렴해야함
 * 재사용 가능한 모듈은 최대한 재사용 가능 해야한다.
 * 안전해야한다
 
-#### **Flight Controller**
-##### Processor
+### 푸품 선정
+* Flight Controller : pixhwak1
+* ESC : BLHeli-s ESC 20A
+* BLDC Motor : TAROT2204II
+* GPS Module : Ublox M8N GPS Module with compass
+* Battery : 3셀 리튬 폴리머 베터리팩
+* Telemetry : FPV Radio Telemetry Ground/Air Module
+* RC Module : TFR4 SB
+* 프로펠러 : 5 X 4.5R
+* Frame : 레이싱용 소형 드론 프레임
+
+### **Flight Controller**
+#### Processor
 * 32bit STM32F427 Cortex M4 core with FPU
 * 168 MHz
 * 256 KB RAM
 * 2 MB Flash
 * 32 bit STM32F103 failsafe co-processor
 
-##### **Sensors**
+#### **Sensors**
 * ST Micro L3GD20H 16 bit gyroscope
 * ST Micro LSM303D 14 bit accelerometer / magnetometer
 * Invensense MPU 6000 3-axis accelerometer/gyroscope
 * MEAS MS5611 barometer
 
-### Prototype Connection Digram
+### Hardware Connection Digram
+
+## Software
+Ardupilot
 
 #### Power Module to FC power
 ![Bettery connection](https://pixhawk.org/_media/users/tutorials/connexions_attopilot-pixhawk.jpg)
@@ -96,18 +107,10 @@
 ### Software
 * Flight Control Software
 * Ground Station
-* Firmwares
+* Firmware
 
 ### Interfacing
 
 ### FlightController와 ESC간의 통신
 ### 경로 계획
-#### Algorthms
-* A-star 알고리즘
-* Raycasting Algorithm
 
-### Flight Control Hardward
-Pixhawk
-
-### Flight Control Software
-Ardupilot
