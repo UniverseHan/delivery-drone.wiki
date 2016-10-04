@@ -69,9 +69,10 @@
 ### 고려사항
 * 가격이 저렴해야함
 * 재사용 가능한 모듈은 최대한 재사용 가능 해야한다.
+* 최대한 간단하게 목적을 달성할 수 있어야 한다.
 * 안전해야한다
 
-### 푸품 선정
+### 부품 선정
 * Flight Controller : pixhwak1
 * ESC : BLHeli-s ESC 20A
 * BLDC Motor : TAROT2204II
