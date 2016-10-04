@@ -120,8 +120,8 @@ Ardupilot
 * Firmware
 
 
-### Core Algorithms
-#### 자세 추정(Attitude Estimation)
+## Core Algorithms
+### 자세 추정(Attitude Estimation)
 [[https://github.com/UniverseHan/delivery-drone/blob/master/IMG_0693.JPG]]
 위에 인용한 대로, 보통 드론에서 사용되는 센서들은 일반적으로 자이로스코프와 3축 가속도센서로 이루어져 있는데, 이것들을 실제 자세를 측정하는것이 아니라 오직 선가속도와 각속도만 제공하기 때문에 적절한 자세 추정 알고리즘이 필요하다.
 
