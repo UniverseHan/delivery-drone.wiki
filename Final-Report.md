@@ -20,4 +20,7 @@
 
 ## Details
 ### FlightController와 ESC간의 통신
-### 
+### 경로 계획
+#### Algorthms
+* A-star 알고리즘
+* Raycasting Algorithm
