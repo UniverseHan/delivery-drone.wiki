@@ -15,6 +15,11 @@
 - 자세제어 알고리즘 조사
 - ESC Firmware Upload
 
+### 활동 사진
+[[https://github.com/UniverseHan/delivery-drone/blob/master/assemble_01.jpeg]]
+[[https://github.com/UniverseHan/delivery-drone/blob/master/assemble_02.jpeg]]
+[[https://github.com/UniverseHan/delivery-drone/blob/master/assemble_03.jpeg]]
+
 ## 차주 계획
 - Flight Controller와 ESC간의 통신
 - 프로토타입 드론의 비행
