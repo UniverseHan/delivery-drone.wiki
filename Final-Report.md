@@ -78,6 +78,9 @@
 
 ### Prototype Connection Digram
 
+#### Power Module to FC power
+![Bettery connection](https://pixhawk.org/_media/users/tutorials/connexions_attopilot-pixhawk.jpg)
+
 ### Software
 * Flight Control Software
 * Ground Station
