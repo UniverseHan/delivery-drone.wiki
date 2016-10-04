@@ -81,6 +81,7 @@
 * RC Module : TFR4 SB
 * 프로펠러 : 5 X 4.5R
 * Frame : 레이싱용 소형 드론 프레임
+* Power Module : RC 드론용 파워 모듈
 
 ### **Flight Controller**
 #### Processor
