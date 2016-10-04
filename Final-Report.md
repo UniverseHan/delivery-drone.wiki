@@ -18,6 +18,7 @@
 * 전원 구성
 * Motor Control
 * 드론의 조립
+* Flight Controller 선정
 
 ## Hardware Connection Digram
 
@@ -29,3 +30,9 @@
 #### Algorthms
 * A-star 알고리즘
 * Raycasting Algorithm
+
+### Flight Control Hardward
+Pixhawk
+
+### Flight Control Software
+Ardupilot
