@@ -98,11 +98,14 @@
 * Invensense MPU 6000 3-axis accelerometer/gyroscope
 * MEAS MS5611 barometer
 
-### Hardware Connection Digram
+### **Hardware Connection Digram**
+#### Outter Connection Between FC and modules
 [[https://raw.githubusercontent.com/UniverseHan/delivery-drone/master/IMG_0690.JPG]]
+
+#### Drone Motor Connection
 [[https://github.com/UniverseHan/delivery-drone/blob/master/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA%202016-10-05%20%E1%84%8B%E1%85%A9%E1%84%8C%E1%85%A5%E1%86%AB%204.48.09.png]]
 
-### 내부 센서들 블록 선도
+#### 내부 센서들 블록 선도
 [[https://raw.githubusercontent.com/UniverseHan/delivery-drone/master/Sensor_Inner_Schematic.jpg]]
 
 ## Software
