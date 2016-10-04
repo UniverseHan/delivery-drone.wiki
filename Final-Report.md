@@ -98,7 +98,7 @@
 * MEAS MS5611 barometer
 
 ### Hardware Connection Digram
-[[https://github.com/UniverseHan/delivery-drone/blob/master/IMG_0689.JPG]]
+[[https://raw.githubusercontent.com/UniverseHan/delivery-drone/master/IMG_0690.JPG]]
 
 ## Software
 Ardupilot
