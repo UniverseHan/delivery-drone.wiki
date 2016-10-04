@@ -127,6 +127,10 @@ Ardupilot
 
 보통 오픈소스 프로젝트들에서 많이들 사용하는 자세추정 알고리즘은 일반적으로 EKF(Extended Kalman Filter)라고 불리는 확장된 칼만 필터에 근본을 두고 있다. 이에 더하여서 LCF 알고리즘을 확장한 SO(3) Group알고리즘을 사용한다.
 
+### EKF, LCF and NCF on SO(3) group algorithm
+[[https://github.com/UniverseHan/delivery-drone/blob/master/IMG_0694.JPG]]
+[[https://github.com/UniverseHan/delivery-drone/blob/master/IMG_0695.JPG]]
+
 ### 자세 제어
 자세 추정이 완료되면 원하는 자세로의 제어는 일반적인 PID알고리즘과 SAS를 더하여 사용하기로 하였다.
 
