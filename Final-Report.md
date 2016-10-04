@@ -108,16 +108,18 @@
 #### 내부 센서들 블록 선도
 [[https://raw.githubusercontent.com/UniverseHan/delivery-drone/master/Sensor_Inner_Schematic.jpg]]
 
-## Software
-Ardupilot
 
 #### Power Module to FC power
 ![Bettery connection](https://pixhawk.org/_media/users/tutorials/connexions_attopilot-pixhawk.jpg)
 
-### Software
-* Flight Control Software
-* Ground Station
-* Firmware
+## Software
+Real Time OS : NuttX OS
+
+### 대략적인 제어 소프트웨어 구성도
+[[https://github.com/UniverseHan/delivery-drone/blob/master/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA%202016-10-05%20%E1%84%8B%E1%85%A9%E1%84%8C%E1%85%A5%E1%86%AB%205.54.13.png]]
+
+### 자세 제어 소프트웨어 구성도
+[[https://github.com/UniverseHan/delivery-drone/blob/master/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA%202016-10-05%20%E1%84%8B%E1%85%A9%E1%84%8C%E1%85%A5%E1%86%AB%205.54.31.png]]
 
 
 ## Core Algorithms
