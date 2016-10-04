@@ -16,9 +16,9 @@
 - ESC Firmware Upload
 
 ### 활동 사진
-[[https://github.com/UniverseHan/delivery-drone/blob/master/assemble_01.jpeg]]
-[[https://github.com/UniverseHan/delivery-drone/blob/master/assemble_02.jpeg]]
-[[https://github.com/UniverseHan/delivery-drone/blob/master/assemble_03.jpeg]]
+![assemble01](https://github.com/UniverseHan/delivery-drone/blob/master/assemble_01.jpeg)
+![assemble02](https://github.com/UniverseHan/delivery-drone/blob/master/assemble_02.jpeg)
+![assemble03](https://github.com/UniverseHan/delivery-drone/blob/master/assemble_03.jpeg)
 
 ## 차주 계획
 - Flight Controller와 ESC간의 통신
