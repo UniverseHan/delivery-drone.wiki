@@ -16,6 +16,7 @@
 ## 해결한 문제들
 * 전원 구성
 * Motor Control
+* 드론의 조립
 
 ## Hardware Connection Digram
 
